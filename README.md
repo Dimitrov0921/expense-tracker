@@ -98,9 +98,3 @@ The static/SPA fallback is only enabled when `client/dist` exists, so the normal
 - Start command: `npm start`
 - Environment variables: `DATABASE_URL`, `CLIENT_ORIGIN` (your Vercel URL), and `PORT` is provided by Render.
 
-### Vercel (client)
-
-- Root directory: `client`
-- Build command: `npm run build`
-- Output directory: `dist`
-- Environment variables: `VITE_API_URL` = your Render service URL (no trailing slash).
